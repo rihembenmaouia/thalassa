@@ -1,0 +1,2 @@
+{"name":"thalassa-admin","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},
+"dependencies":{"archiver":"^7.0.1","bcryptjs":"^2.4.3","express":"^4.21.0","express-session":"^1.18.0","multer":"^2.0.0","sharp":"^0.34.0"}}

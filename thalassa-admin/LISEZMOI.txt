@@ -1,0 +1,21 @@
+THALASSA HOTELS - SITE + ADMINISTRATION
+
+INSTALLATION (Windows)
+ 1. Installer Node.js LTS (nodejs.org). ffmpeg doit etre installe (deja fait).
+ 2. Ouvrir ce dossier dans VS Code, puis Terminal > New Terminal:
+        npm install
+        npm start
+ 3. Site:   http://localhost:3000
+    Admin:  http://localhost:3000/admin   (1ere visite: creer le mot de passe)
+
+DANS L'ADMIN
+ - Un onglet par hotel: textes, chiffres, services, categories, photos, videos.
+ - Photos: reduites automatiquement. "Couverture" = image de l'accueil.
+ - Videos: compressees en 720p automatiquement; "Utiliser en haut de page" = video d'ambiance.
+ - Onglet General: nom, email, telephone, WhatsApp, logos, mot de passe.
+ - Les ZIP par categorie sont generes automatiquement. Aucun compte pour les agences.
+
+DONNEES: dossier "data" (site.json, admin.json, media/). A sauvegarder regulierement.
+
+MISE EN LIGNE: hebergement Node.js necessaire (VPS, ou cPanel avec "Setup Node.js App").
+ Variables: PORT, DATA_DIR (dossier persistant). Mettre le site en HTTPS.

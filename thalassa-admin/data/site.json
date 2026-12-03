@@ -1,0 +1,2199 @@
+{
+ "groupe": {
+  "nom": "Thalassa Hotels",
+  "email": "contact@thalassa-hotels.net",
+  "tel": "+216 73 520 520",
+  "whatsapp": "+216 96 299 587",
+  "logo": "logo-fc52c87739.png"
+ },
+ "logos": [
+  {
+   "id": "8ef98186a1",
+   "ext": ".jpg",
+   "name": "Thalassa_Mahdia_4_.jpg",
+   "published": true
+  },
+  {
+   "id": "348362f210",
+   "ext": ".jpg",
+   "name": "Thalassa_Hotels (2).jpg",
+   "published": true
+  },
+  {
+   "id": "cc402eba4e",
+   "ext": ".jpg",
+   "name": "Royal_Thalassa_Monastir_5_.jpg",
+   "published": true
+  },
+  {
+   "id": "eda41e0c76",
+   "ext": ".jpg",
+   "name": "Royal_Elyssa_Thalasso&spa_Monastir.jpg",
+   "published": true
+  },
+  {
+   "id": "a29f92d692",
+   "ext": ".jpg",
+   "name": "LUsine_club_de_sport (1).jpg",
+   "published": true
+  },
+  {
+   "id": "c10911b98a",
+   "ext": ".jpg",
+   "name": "Eric_zemmour_beaute_prestige (1).jpg",
+   "published": true
+  },
+  {
+   "id": "7126460fb1",
+   "ext": ".jpg",
+   "name": "Aquaspalsh_Thalassa_Sousse (1).jpg",
+   "published": true
+  },
+  {
+   "id": "c6aa3d08ce",
+   "ext": ".pdf",
+   "name": "Thalassa-Hotels.pdf",
+   "published": true
+  },
+  {
+   "id": "4c8ea5c9fa",
+   "ext": ".pdf",
+   "name": "_Thalassa_Mahdia.pdf",
+   "published": true
+  },
+  {
+   "id": "baccf905dd",
+   "ext": ".pdf",
+   "name": "Thalassa_sousse.pdf",
+   "published": true
+  },
+  {
+   "id": "40b8906551",
+   "ext": ".pdf",
+   "name": "Royal_thalassa.pdf",
+   "published": true
+  },
+  {
+   "id": "835bda5e45",
+   "ext": ".pdf",
+   "name": "Royal_Elyssa_thalasso&spa_Monastir.pdf",
+   "published": true
+  },
+  {
+   "id": "4630d8695f",
+   "ext": ".pdf",
+   "name": "logo_Aquasplash_.pdf",
+   "published": true
+  },
+  {
+   "id": "851af4fbf4",
+   "ext": ".pdf",
+   "name": "l'usine_club_de_sport.pdf",
+   "published": true
+  },
+  {
+   "id": "882bb09cde",
+   "ext": ".pdf",
+   "name": "Eric_Zemmour.pdf",
+   "published": true
+  },
+  {
+   "id": "65c58c1d32",
+   "ext": ".jpg",
+   "name": "Thalassa_Sousse_4_.jpg",
+   "published": true
+  }
+ ],
+ "hotels": {
+  "sousse": {
+   "nom": "Royal Elyssa Thalasso et Spa",
+   "ville": "Monastir",
+   "email": "dg.elyssa@thalassa-hotels.com.",
+   "tel": "+216 96 302 606",
+   "facebook": "https://www.facebook.com/ElyssaThalassoSpaMonastir/?locale=fr_FR",
+   "instagram": "https://www.instagram.com/explore/locations/120674358018942/royal-elyssa-thalasso-spa-monastir-tunisie/",
+   "linkedin": "",
+   "lieu": "",
+   "accroche": "Le spa face à la baie de Sousse",
+   "description": "Un hôtel balnéaire pensé pour le bien-être.",
+   "chiffres": [
+    [
+     "300",
+     "chambres"
+    ],
+    [
+     "4",
+     "restaurants"
+    ]
+   ],
+   "services": [],
+   "map": "Royal Elyssa Thalasso Spa Sousse",
+   "cats": [
+    {
+     "id": "3ec09ad204",
+     "label": "Carre VIP Suites Spa",
+     "photos": [
+      {
+       "id": "0dbb224788",
+       "mb": 0.3
+      },
+      {
+       "id": "221474376c",
+       "mb": 0.2
+      },
+      {
+       "id": "92525b04fb",
+       "mb": 0.2
+      }
+     ]
+    },
+    {
+     "id": "81bb27fdb3",
+     "label": "Suites Spa",
+     "photos": [
+      {
+       "id": "d7af6f9d03",
+       "mb": 0.2
+      },
+      {
+       "id": "baf79a5295",
+       "mb": 0.2
+      },
+      {
+       "id": "7652a0f767",
+       "mb": 0.2
+      },
+      {
+       "id": "4cd083f459",
+       "mb": 0.2
+      },
+      {
+       "id": "c55d7fa6f5",
+       "mb": 0.2
+      },
+      {
+       "id": "005440b239",
+       "mb": 0.3
+      },
+      {
+       "id": "2dc1b64864",
+       "mb": 0.2
+      },
+      {
+       "id": "5387bd5b10",
+       "mb": 0.2
+      },
+      {
+       "id": "7edb87e5f8",
+       "mb": 0.3
+      },
+      {
+       "id": "33efe12a28",
+       "mb": 0.2
+      },
+      {
+       "id": "25b8c97598",
+       "mb": 0.3
+      },
+      {
+       "id": "f696d795bf",
+       "mb": 0.2
+      },
+      {
+       "id": "3e210fd65a",
+       "mb": 0.3
+      },
+      {
+       "id": "8a271a5291",
+       "mb": 0.2
+      },
+      {
+       "id": "1f1807bdb1",
+       "mb": 0.2
+      },
+      {
+       "id": "e3a5ef8af0",
+       "mb": 0.3
+      },
+      {
+       "id": "114de6c65a",
+       "mb": 0.3
+      },
+      {
+       "id": "73c3763226",
+       "mb": 0.4
+      },
+      {
+       "id": "cf98d65e6d",
+       "mb": 0.3
+      },
+      {
+       "id": "8238999aa0",
+       "mb": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b0c6f636e4",
+     "label": "Club de Sports L Usine",
+     "photos": [
+      {
+       "id": "3937a5983d",
+       "mb": 0.3
+      },
+      {
+       "id": "e82dc554bd",
+       "mb": 0.3
+      },
+      {
+       "id": "17ff5dc18f",
+       "mb": 0.3
+      },
+      {
+       "id": "ce9abbfa87",
+       "mb": 0.3
+      },
+      {
+       "id": "1cf87f3b20",
+       "mb": 0.2
+      },
+      {
+       "id": "bf23f349fd",
+       "mb": 0.4
+      },
+      {
+       "id": "32a1981be8",
+       "mb": 0.3
+      },
+      {
+       "id": "ef327d7e27",
+       "mb": 0.3
+      },
+      {
+       "id": "eaecf34933",
+       "mb": 0.3
+      },
+      {
+       "id": "18400ddd27",
+       "mb": 0.4
+      },
+      {
+       "id": "de58f167f4",
+       "mb": 0.3
+      },
+      {
+       "id": "dce62dfbd6",
+       "mb": 0.3
+      },
+      {
+       "id": "76e709cdb9",
+       "mb": 0.3
+      },
+      {
+       "id": "ec5cfba26a",
+       "mb": 0.2
+      },
+      {
+       "id": "06a22f2d2b",
+       "mb": 0.3
+      },
+      {
+       "id": "f270c47601",
+       "mb": 0.3
+      },
+      {
+       "id": "043c4194a8",
+       "mb": 0.3
+      },
+      {
+       "id": "5d82d48e15",
+       "mb": 0.3
+      },
+      {
+       "id": "15d6859b4f",
+       "mb": 0.3
+      },
+      {
+       "id": "38fb5ec4e8",
+       "mb": 0.3
+      },
+      {
+       "id": "3c18de3690",
+       "mb": 0.3
+      },
+      {
+       "id": "18f32d4974",
+       "mb": 0.3
+      },
+      {
+       "id": "6cafb6e274",
+       "mb": 0.3
+      },
+      {
+       "id": "0b7d7b6805",
+       "mb": 0.3
+      },
+      {
+       "id": "9990cf0615",
+       "mb": 0.3
+      },
+      {
+       "id": "393cf9a660",
+       "mb": 0.3
+      },
+      {
+       "id": "15af7d5f2b",
+       "mb": 0.3
+      },
+      {
+       "id": "4c56847965",
+       "mb": 0.2
+      },
+      {
+       "id": "802d8da472",
+       "mb": 0.2
+      },
+      {
+       "id": "b84efef743",
+       "mb": 0.2
+      },
+      {
+       "id": "a256eb50df",
+       "mb": 0.2
+      },
+      {
+       "id": "7c28782fd0",
+       "mb": 0.2
+      },
+      {
+       "id": "a0fc4c16b5",
+       "mb": 0.2
+      },
+      {
+       "id": "a963cd8b95",
+       "mb": 0.2
+      },
+      {
+       "id": "b97786b3b1",
+       "mb": 0.2
+      },
+      {
+       "id": "843306e96b",
+       "mb": 0.2
+      },
+      {
+       "id": "ca90b96007",
+       "mb": 0.2
+      },
+      {
+       "id": "06a45d3b40",
+       "mb": 0.3
+      },
+      {
+       "id": "3e24148ddf",
+       "mb": 0.3
+      },
+      {
+       "id": "08fa2cfe03",
+       "mb": 0.3
+      },
+      {
+       "id": "025a01df1d",
+       "mb": 0.3
+      },
+      {
+       "id": "bed60badfc",
+       "mb": 0.4
+      },
+      {
+       "id": "31172a4b78",
+       "mb": 0.3
+      },
+      {
+       "id": "d87d7381aa",
+       "mb": 0.2
+      },
+      {
+       "id": "15f0d69d75",
+       "mb": 0.3
+      },
+      {
+       "id": "e9464f12ff",
+       "mb": 0.3
+      },
+      {
+       "id": "c954978c04",
+       "mb": 0.3
+      },
+      {
+       "id": "a8a701a147",
+       "mb": 0.3
+      },
+      {
+       "id": "d8b1bb7912",
+       "mb": 0.3
+      },
+      {
+       "id": "589562a4de",
+       "mb": 0.3
+      },
+      {
+       "id": "b4a572dfb2",
+       "mb": 0.2
+      },
+      {
+       "id": "6c5f8d2afa",
+       "mb": 0.2
+      },
+      {
+       "id": "ab9af3eb1c",
+       "mb": 0.3
+      },
+      {
+       "id": "d95aa76356",
+       "mb": 0.3
+      },
+      {
+       "id": "4af97508a1",
+       "mb": 0.1
+      },
+      {
+       "id": "524720b26e",
+       "mb": 0.1
+      },
+      {
+       "id": "f04e217ad7",
+       "mb": 0.1
+      },
+      {
+       "id": "bc211eaa47",
+       "mb": 0.1
+      },
+      {
+       "id": "683c595905",
+       "mb": 0.1
+      },
+      {
+       "id": "297d4a1517",
+       "mb": 0.1
+      },
+      {
+       "id": "c350ed0650",
+       "mb": 0.2
+      },
+      {
+       "id": "9b8471d6f7",
+       "mb": 0.2
+      },
+      {
+       "id": "c62d8e42cd",
+       "mb": 0.2
+      },
+      {
+       "id": "cf7290a0ba",
+       "mb": 0.1
+      },
+      {
+       "id": "bd05029d3a",
+       "mb": 0.2
+      },
+      {
+       "id": "603d468f50",
+       "mb": 0.2
+      },
+      {
+       "id": "860a879b0e",
+       "mb": 0.3
+      },
+      {
+       "id": "b5643c8451",
+       "mb": 0.2
+      },
+      {
+       "id": "29b1625253",
+       "mb": 0.2
+      },
+      {
+       "id": "9e0a6e38df",
+       "mb": 0.3
+      },
+      {
+       "id": "cc042ebf06",
+       "mb": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b1fc850669",
+     "label": "Espace Thalion",
+     "photos": [
+      {
+       "id": "8e426be252",
+       "mb": 0.2
+      },
+      {
+       "id": "4d34711d4b",
+       "mb": 0.2
+      },
+      {
+       "id": "55d6d9a1e1",
+       "mb": 0.3
+      },
+      {
+       "id": "a62d194ba4",
+       "mb": 0.3
+      },
+      {
+       "id": "c3309379a4",
+       "mb": 0.1
+      },
+      {
+       "id": "f4b48b1be8",
+       "mb": 0.2
+      },
+      {
+       "id": "1ff9a4c2ad",
+       "mb": 0.3
+      },
+      {
+       "id": "fb3bcdf8ab",
+       "mb": 0.3
+      },
+      {
+       "id": "08a0c8407e",
+       "mb": 0.2
+      },
+      {
+       "id": "0e3d3be081",
+       "mb": 0.4
+      },
+      {
+       "id": "b1fc114744",
+       "mb": 0.5
+      },
+      {
+       "id": "ca9e80c89e",
+       "mb": 0.1
+      },
+      {
+       "id": "8c9ea41316",
+       "mb": 0.2
+      },
+      {
+       "id": "2a91043243",
+       "mb": 0.2
+      },
+      {
+       "id": "77c148aef3",
+       "mb": 0.2
+      },
+      {
+       "id": "828f82259c",
+       "mb": 0.3
+      },
+      {
+       "id": "ba4556f6da",
+       "mb": 0.2
+      },
+      {
+       "id": "7b517ca85a",
+       "mb": 0.3
+      },
+      {
+       "id": "316cd122a7",
+       "mb": 0.2
+      },
+      {
+       "id": "57467e57b4",
+       "mb": 0.2
+      },
+      {
+       "id": "c64048c120",
+       "mb": 0.3
+      },
+      {
+       "id": "d89562d32c",
+       "mb": 0.3
+      },
+      {
+       "id": "54d0739d7d",
+       "mb": 0.1
+      },
+      {
+       "id": "275946d652",
+       "mb": 0.5
+      },
+      {
+       "id": "2ee4664692",
+       "mb": 0.2
+      },
+      {
+       "id": "176cbe82bd",
+       "mb": 0.5
+      },
+      {
+       "id": "1bd1a96d96",
+       "mb": 0.5
+      },
+      {
+       "id": "bd53836e0d",
+       "mb": 0.3
+      },
+      {
+       "id": "45c81e8c2e",
+       "mb": 0.3
+      },
+      {
+       "id": "1f4cd8ac82",
+       "mb": 0.3
+      },
+      {
+       "id": "4f76af6a04",
+       "mb": 0.4
+      },
+      {
+       "id": "afefac11b4",
+       "mb": 0.3
+      },
+      {
+       "id": "4f1ed51ec0",
+       "mb": 0.2
+      }
+     ]
+    },
+    {
+     "id": "a76fed127b",
+     "label": "Espace THEMAE",
+     "photos": [
+      {
+       "id": "beb58099e9",
+       "mb": 0.2
+      },
+      {
+       "id": "408c28409e",
+       "mb": 0.2
+      },
+      {
+       "id": "5044aa9c63",
+       "mb": 0.2
+      },
+      {
+       "id": "7f116a4cc5",
+       "mb": 0.2
+      },
+      {
+       "id": "6e27fb441f",
+       "mb": 0.2
+      },
+      {
+       "id": "468051e5e2",
+       "mb": 0.2
+      },
+      {
+       "id": "2427e44a92",
+       "mb": 0.2
+      },
+      {
+       "id": "87553d8e34",
+       "mb": 0.1
+      },
+      {
+       "id": "caae4dfa34",
+       "mb": 0.3
+      },
+      {
+       "id": "9fa69f98ed",
+       "mb": 0.2
+      },
+      {
+       "id": "5f43f58452",
+       "mb": 0.3
+      },
+      {
+       "id": "07c857a500",
+       "mb": 0.1
+      },
+      {
+       "id": "d9cd33710d",
+       "mb": 0.3
+      },
+      {
+       "id": "c96539c0e3",
+       "mb": 0.2
+      },
+      {
+       "id": "88ab9c87d0",
+       "mb": 0.1
+      },
+      {
+       "id": "9156df83f2",
+       "mb": 0.2
+      },
+      {
+       "id": "b22f3361b2",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "0406c94d16",
+     "label": "Salon de Coiffure Eric Zemmour",
+     "photos": [
+      {
+       "id": "266c27e656",
+       "mb": 0.1
+      },
+      {
+       "id": "540729bdbf",
+       "mb": 0.1
+      },
+      {
+       "id": "b74b4f6c78",
+       "mb": 0.2
+      }
+     ]
+    }
+   ],
+   "videos": [],
+   "heroVid": null,
+   "heroImg": "photo",
+   "court": "Royal Elyssa",
+   "logo": null,
+   "heroV": 1795693109507,
+   "docs": [],
+   "stars": 5
+  },
+  "monastir": {
+   "nom": "Royal Thalassa Monastir",
+   "ville": "Monastir",
+   "email": "monastir@thalassa-hotels.com",
+   "tel": "+216 73 520 520",
+   "facebook": "https://www.facebook.com/ThalassaHotels/?locale=fr_FR",
+   "instagram": "https://www.instagram.com/thalassahotels/",
+   "linkedin": "",
+   "lieu": "",
+   "accroche": "Les pieds dans l’eau, au calme",
+   "description": "Au bord d’une des plus belles plages de Monastir.",
+   "chiffres": [
+    [
+     "300",
+     "chambres"
+    ],
+    [
+     "3",
+     "restaurants"
+    ]
+   ],
+   "services": [],
+   "map": "Royal Thalassa Monastir",
+   "cats": [
+    {
+     "id": "cd65070dae",
+     "label": "Bars",
+     "photos": [
+      {
+       "id": "cc6fa96a75",
+       "mb": 0.3
+      },
+      {
+       "id": "0354cce745",
+       "mb": 0.2
+      },
+      {
+       "id": "1f5259b63c",
+       "mb": 0.3
+      },
+      {
+       "id": "049a5dd103",
+       "mb": 0.2
+      },
+      {
+       "id": "5f621672d8",
+       "mb": 0.3
+      },
+      {
+       "id": "30ec22f0e9",
+       "mb": 0.3
+      },
+      {
+       "id": "03ebe3b68b",
+       "mb": 0.3
+      },
+      {
+       "id": "e24c796a1a",
+       "mb": 0.2
+      },
+      {
+       "id": "7916e934fb",
+       "mb": 0.4
+      },
+      {
+       "id": "965738ac71",
+       "mb": 0.2
+      },
+      {
+       "id": "9f7ea36bf0",
+       "mb": 0.2
+      },
+      {
+       "id": "08f20b0533",
+       "mb": 0.3
+      },
+      {
+       "id": "ba9865fe20",
+       "mb": 0.4
+      }
+     ]
+    },
+    {
+     "id": "135f80d82b",
+     "label": "Exterieurs - Outdoors",
+     "photos": [
+      {
+       "id": "4173b6e268",
+       "mb": 0.4
+      },
+      {
+       "id": "e88626548b",
+       "mb": 0.5
+      },
+      {
+       "id": "2712ac809c",
+       "mb": 0.2
+      },
+      {
+       "id": "bf9673c037",
+       "mb": 0.5
+      },
+      {
+       "id": "dfe31f8031",
+       "mb": 0.5
+      },
+      {
+       "id": "38623f2479",
+       "mb": 0.5
+      },
+      {
+       "id": "71aef54d6d",
+       "mb": 0.4
+      },
+      {
+       "id": "276a02b09f",
+       "mb": 0.5
+      },
+      {
+       "id": "6b1253a725",
+       "mb": 0.4
+      },
+      {
+       "id": "a003709b68",
+       "mb": 0.3
+      },
+      {
+       "id": "c9de269df3",
+       "mb": 0.4
+      },
+      {
+       "id": "d99536daf3",
+       "mb": 0.4
+      },
+      {
+       "id": "958c438eb1",
+       "mb": 0.3
+      },
+      {
+       "id": "f9a56ccaa3",
+       "mb": 0.6
+      }
+     ]
+    },
+    {
+     "id": "8fe0f4fd93",
+     "label": "Hebergement - Accomodation",
+     "photos": [
+      {
+       "id": "92108b7b9a",
+       "mb": 0.2
+      },
+      {
+       "id": "866d8a8cc6",
+       "mb": 0.2
+      },
+      {
+       "id": "07cd4dd8dd",
+       "mb": 0.3
+      },
+      {
+       "id": "f6c2a5a2cd",
+       "mb": 0.2
+      },
+      {
+       "id": "5402778cc3",
+       "mb": 0.3
+      },
+      {
+       "id": "d3536e5474",
+       "mb": 0.2
+      },
+      {
+       "id": "5977ad57a3",
+       "mb": 0.2
+      },
+      {
+       "id": "635ee2cc65",
+       "mb": 0.3
+      },
+      {
+       "id": "2cbf84d564",
+       "mb": 0.2
+      },
+      {
+       "id": "cb3be66adb",
+       "mb": 0.2
+      },
+      {
+       "id": "3ed291676e",
+       "mb": 0.2
+      },
+      {
+       "id": "5a0de538a6",
+       "mb": 0.2
+      },
+      {
+       "id": "9253bb0312",
+       "mb": 0.2
+      },
+      {
+       "id": "93691bf8f4",
+       "mb": 0.2
+      },
+      {
+       "id": "c9b927f6aa",
+       "mb": 0.2
+      },
+      {
+       "id": "b331c89b67",
+       "mb": 0.2
+      },
+      {
+       "id": "7011e37e0b",
+       "mb": 0.2
+      },
+      {
+       "id": "786b1a38a3",
+       "mb": 0.3
+      },
+      {
+       "id": "a469d85eb1",
+       "mb": 0.3
+      },
+      {
+       "id": "5bd3b4b450",
+       "mb": 0.3
+      },
+      {
+       "id": "8c32fe36c8",
+       "mb": 0.3
+      },
+      {
+       "id": "84c0bf1d74",
+       "mb": 0.2
+      },
+      {
+       "id": "c08b705b80",
+       "mb": 0.2
+      },
+      {
+       "id": "8e1ea6d7a1",
+       "mb": 0.2
+      },
+      {
+       "id": "eb9007dc23",
+       "mb": 0.2
+      },
+      {
+       "id": "12e7e97b2a",
+       "mb": 0.2
+      },
+      {
+       "id": "84aaf5735e",
+       "mb": 0.2
+      },
+      {
+       "id": "fd332b28a5",
+       "mb": 0.2
+      }
+     ]
+    },
+    {
+     "id": "04b24e25da",
+     "label": "Mini club - Kids Mini Club",
+     "photos": [
+      {
+       "id": "1fc25269a8",
+       "mb": 0.1
+      },
+      {
+       "id": "30129a2780",
+       "mb": 0.5
+      },
+      {
+       "id": "5ca2c8c31f",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "ea58f5e2b0",
+     "label": "Parcours de Golf - Golf courses",
+     "photos": [
+      {
+       "id": "e5bce65173",
+       "mb": 0.1
+      },
+      {
+       "id": "347a2b993b",
+       "mb": 0.4
+      },
+      {
+       "id": "d9a623bc01",
+       "mb": 0.4
+      },
+      {
+       "id": "ba1d0e7cf7",
+       "mb": 0.6
+      },
+      {
+       "id": "237c11530d",
+       "mb": 0.5
+      },
+      {
+       "id": "34ca15a97c",
+       "mb": 0.4
+      },
+      {
+       "id": "eb985ccc0f",
+       "mb": 0.6
+      },
+      {
+       "id": "9c75e76bce",
+       "mb": 0.4
+      },
+      {
+       "id": "2dbcc5d0a7",
+       "mb": 0.4
+      },
+      {
+       "id": "652de74b26",
+       "mb": 0.8
+      },
+      {
+       "id": "bda6225e82",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "02b31cf0c9",
+     "label": "Piscines - Pools",
+     "photos": [
+      {
+       "id": "910ce664f1",
+       "mb": 0.4
+      },
+      {
+       "id": "fd9fe8b00f",
+       "mb": 0.5
+      },
+      {
+       "id": "f64c8d3225",
+       "mb": 0.6
+      },
+      {
+       "id": "1493d67754",
+       "mb": 0.7
+      },
+      {
+       "id": "c7e4126333",
+       "mb": 0.5
+      },
+      {
+       "id": "34e4629117",
+       "mb": 0.3
+      },
+      {
+       "id": "63b9056074",
+       "mb": 0.4
+      },
+      {
+       "id": "3ea4fa0c7b",
+       "mb": 0.4
+      },
+      {
+       "id": "90129b5385",
+       "mb": 0.4
+      },
+      {
+       "id": "33f683bb3e",
+       "mb": 0.4
+      },
+      {
+       "id": "e6c3377e8a",
+       "mb": 0.4
+      },
+      {
+       "id": "e2a4418f99",
+       "mb": 0.4
+      },
+      {
+       "id": "02944402d3",
+       "mb": 0.5
+      },
+      {
+       "id": "c4033fd23c",
+       "mb": 0.4
+      },
+      {
+       "id": "a7be1fa732",
+       "mb": 0.5
+      },
+      {
+       "id": "dfaf6dee23",
+       "mb": 0.6
+      },
+      {
+       "id": "27c5c725cd",
+       "mb": 0.4
+      },
+      {
+       "id": "ae83d20b21",
+       "mb": 0.3
+      },
+      {
+       "id": "3c12d30507",
+       "mb": 0.6
+      },
+      {
+       "id": "c0c4338342",
+       "mb": 0.5
+      },
+      {
+       "id": "32bfc083ad",
+       "mb": 0.4
+      },
+      {
+       "id": "c669c06daf",
+       "mb": 0.3
+      },
+      {
+       "id": "8262f3cb0c",
+       "mb": 0.4
+      },
+      {
+       "id": "726eef8bda",
+       "mb": 0.3
+      },
+      {
+       "id": "ceb982604b",
+       "mb": 0.4
+      },
+      {
+       "id": "f5011c2baf",
+       "mb": 0.2
+      },
+      {
+       "id": "2f4abdf849",
+       "mb": 0.4
+      },
+      {
+       "id": "91aaadf908",
+       "mb": 0.5
+      },
+      {
+       "id": "296c26be6b",
+       "mb": 0.5
+      },
+      {
+       "id": "fd6469c5d8",
+       "mb": 0.2
+      },
+      {
+       "id": "47d65862dd",
+       "mb": 0.4
+      },
+      {
+       "id": "f7021778b7",
+       "mb": 0.5
+      },
+      {
+       "id": "7c780e22ec",
+       "mb": 0.4
+      },
+      {
+       "id": "6fd9794fc0",
+       "mb": 0.5
+      }
+     ]
+    },
+    {
+     "id": "2e2b2400f1",
+     "label": "Plage - Beaches",
+     "photos": [
+      {
+       "id": "c6a90bf5e2",
+       "mb": 0.4
+      },
+      {
+       "id": "cb83ca36f8",
+       "mb": 0.2
+      },
+      {
+       "id": "641ed69e34",
+       "mb": 0.4
+      },
+      {
+       "id": "8c4c424854",
+       "mb": 0.3
+      },
+      {
+       "id": "764267edb1",
+       "mb": 0.3
+      },
+      {
+       "id": "39e6559ed6",
+       "mb": 0.4
+      }
+     ]
+    },
+    {
+     "id": "d8c73ff42c",
+     "label": "Reception - Lobby",
+     "photos": [
+      {
+       "id": "512a58d536",
+       "mb": 0.3
+      },
+      {
+       "id": "b9a147f0b6",
+       "mb": 0.3
+      },
+      {
+       "id": "27b164fab4",
+       "mb": 0.3
+      },
+      {
+       "id": "8066b8f1fe",
+       "mb": 0.4
+      },
+      {
+       "id": "d8787b13b1",
+       "mb": 0.2
+      },
+      {
+       "id": "c561faf160",
+       "mb": 0.3
+      },
+      {
+       "id": "0981cca84c",
+       "mb": 0.5
+      },
+      {
+       "id": "c2bff8bfad",
+       "mb": 0.3
+      },
+      {
+       "id": "13afee3949",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "c3d1ff655d",
+     "label": "Restaurants",
+     "photos": [
+      {
+       "id": "da80ab370a",
+       "mb": 0.4
+      }
+     ]
+    },
+    {
+     "id": "77cdaa6283",
+     "label": "reunion - Meeting",
+     "photos": [
+      {
+       "id": "d6bf2204f9",
+       "mb": 0.3
+      },
+      {
+       "id": "5a986d2145",
+       "mb": 0.4
+      },
+      {
+       "id": "4fb8c3d45c",
+       "mb": 0.2
+      },
+      {
+       "id": "441d29041b",
+       "mb": 0.4
+      },
+      {
+       "id": "5656c268c8",
+       "mb": 0.4
+      },
+      {
+       "id": "4ae1e08f08",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "22d6c6610b",
+     "label": "Sports et Animation - Sport and Entertainment",
+     "photos": [
+      {
+       "id": "8c76967e96",
+       "mb": 0.6
+      },
+      {
+       "id": "c925e1f19a",
+       "mb": 0.4
+      },
+      {
+       "id": "10569a496c",
+       "mb": 0.5
+      },
+      {
+       "id": "cbc192bad6",
+       "mb": 0.3
+      },
+      {
+       "id": "7a2f470123",
+       "mb": 0.4
+      },
+      {
+       "id": "51ad143e67",
+       "mb": 0.3
+      },
+      {
+       "id": "cc4737169c",
+       "mb": 0.3
+      },
+      {
+       "id": "d86d35d67d",
+       "mb": 0.2
+      },
+      {
+       "id": "da55433482",
+       "mb": 0.1
+      }
+     ]
+    },
+    {
+     "id": "e7131b1422",
+     "label": "Photo de nuit - Night photos",
+     "photos": [
+      {
+       "id": "115f044c2d",
+       "url": "https://res.cloudinary.com/aq3bgyhl/image/upload/v1795856004/e371e4cf4b.jpg"
+      },
+      {
+       "id": "cbec2bb521",
+       "url": "https://res.cloudinary.com/aq3bgyhl/image/upload/v1795856004/bfd7583526.jpg"
+      },
+      {
+       "id": "638611fb85",
+       "url": "https://res.cloudinary.com/aq3bgyhl/image/upload/v1795856004/85734544bc.jpg"
+      },
+      {
+       "id": "7956a61108",
+       "url": "https://res.cloudinary.com/aq3bgyhl/image/upload/v1795856002/99db3856e8.jpg"
+      }
+     ]
+    }
+   ],
+   "videos": [],
+   "court": "Royal Thalassa",
+   "logo": null,
+   "heroImg": "photo",
+   "heroV": 1795709266914,
+   "docs": [
+    {
+     "id": "d012c91317",
+     "ext": ".pdf",
+     "title": "Brochure_Royal_Anglais_2018",
+     "mb": 10.36
+    }
+   ],
+   "stars": 5
+  },
+  "mahdia": {
+   "nom": "Thalassa Mahdia Aquapark",
+   "ville": "Mahdia",
+   "email": "thalassa.mahdia@thalassa-hotels.com",
+   "tel": "+216 73 682 333",
+   "facebook": "https://www.facebook.com/thalassahotelsmahdiatunisie/?locale=fr_FR",
+   "instagram": "https://www.instagram.com/thalassahotels/",
+   "linkedin": "",
+   "lieu": "",
+   "accroche": "L’aquapark qui fait le séjour",
+   "description": "Un hôtel pour les familles, construit autour de son parc aquatique.",
+   "chiffres": [
+    [
+     "300",
+     "chambres"
+    ],
+    [
+     "12",
+     "toboggans"
+    ]
+   ],
+   "services": [],
+   "map": "Thalassa Mahdia Aquapark",
+   "cats": [
+    {
+     "id": "38cda8b1c6",
+     "label": "Bars",
+     "photos": [
+      {
+       "id": "eddf5f117c",
+       "mb": 0.4
+      },
+      {
+       "id": "5f78b7fec5",
+       "mb": 0.6
+      },
+      {
+       "id": "1bf24597ee",
+       "mb": 0.2
+      },
+      {
+       "id": "046df7b164",
+       "mb": 0.2
+      },
+      {
+       "id": "66a32bf10d",
+       "mb": 0.4
+      }
+     ]
+    },
+    {
+     "id": "774e33e5b6",
+     "label": "Exterieurs - Outdoors",
+     "photos": [
+      {
+       "id": "8bc75908cc",
+       "mb": 0.5
+      },
+      {
+       "id": "f1fa2ee94d",
+       "mb": 0.4
+      }
+     ]
+    },
+    {
+     "id": "6f2b451cd1",
+     "label": "Hebergement - Accomodation",
+     "photos": [
+      {
+       "id": "d13e5ceedd",
+       "mb": 0.1
+      },
+      {
+       "id": "f0dea0b683",
+       "mb": 0.1
+      },
+      {
+       "id": "cea0e71d3f",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "d5d249a1e8",
+     "label": "Mini club - Kid's Mini Club",
+     "photos": [
+      {
+       "id": "2b33c858d5",
+       "mb": 0.7
+      },
+      {
+       "id": "4379b32678",
+       "mb": 0.5
+      },
+      {
+       "id": "57fa61ae31",
+       "mb": 0.6
+      }
+     ]
+    },
+    {
+     "id": "e21bd2464b",
+     "label": "Photos de nuit - Night photos",
+     "photos": [
+      {
+       "id": "460a9311ee",
+       "mb": 0.4
+      },
+      {
+       "id": "04a3e2fdf3",
+       "mb": 0.2
+      },
+      {
+       "id": "b46837a5be",
+       "mb": 0.4
+      },
+      {
+       "id": "f3242106de",
+       "mb": 0.4
+      },
+      {
+       "id": "96204f9093",
+       "mb": 0.3
+      },
+      {
+       "id": "3e33f265de",
+       "mb": 0.4
+      },
+      {
+       "id": "0f5758bf08",
+       "mb": 0.4
+      }
+     ]
+    },
+    {
+     "id": "b3caaf763a",
+     "label": "Picines - Pools",
+     "photos": [
+      {
+       "id": "a58354875e",
+       "mb": 0.5
+      },
+      {
+       "id": "24e671f5d8",
+       "mb": 0.5
+      },
+      {
+       "id": "a81e53c46c",
+       "mb": 0.5
+      },
+      {
+       "id": "8a2d867879",
+       "mb": 0.5
+      },
+      {
+       "id": "471eb4dc16",
+       "mb": 0.5
+      },
+      {
+       "id": "ba9bf400b3",
+       "mb": 0.6
+      },
+      {
+       "id": "5f01dafaf2",
+       "mb": 0.7
+      },
+      {
+       "id": "3fd9074b8d",
+       "mb": 0.1
+      },
+      {
+       "id": "a88e8825d9",
+       "mb": 0.5
+      },
+      {
+       "id": "1e3a102134",
+       "mb": 0.6
+      },
+      {
+       "id": "b925ae82c3",
+       "mb": 0.3
+      }
+     ]
+    },
+    {
+     "id": "dca3745294",
+     "label": "Plage - Beaches",
+     "photos": [
+      {
+       "id": "383f5dff02",
+       "mb": 0.5
+      },
+      {
+       "id": "5451d2b528",
+       "mb": 0.6
+      },
+      {
+       "id": "98a95b9c06",
+       "mb": 0.5
+      },
+      {
+       "id": "49da6d318f",
+       "mb": 0.3
+      },
+      {
+       "id": "f13c4fd294",
+       "mb": 0.3
+      },
+      {
+       "id": "19aa851989",
+       "mb": 0.4
+      },
+      {
+       "id": "ecc4216679",
+       "mb": 0.4
+      },
+      {
+       "id": "dc8b907fa7",
+       "mb": 0.7
+      },
+      {
+       "id": "eb7771dd31",
+       "mb": 0.6
+      },
+      {
+       "id": "53b0f808f2",
+       "mb": 0.5
+      },
+      {
+       "id": "1d1f5f3bc0",
+       "mb": 0.3
+      },
+      {
+       "id": "c3597b9ae3",
+       "mb": 0.2
+      },
+      {
+       "id": "60f1e568b7",
+       "mb": 0.4
+      },
+      {
+       "id": "44e9eb2814",
+       "mb": 0.6
+      },
+      {
+       "id": "89f0038d4a",
+       "mb": 0.6
+      },
+      {
+       "id": "d8f0a9c4aa",
+       "mb": 0.6
+      }
+     ]
+    }
+   ],
+   "videos": [],
+   "court": "Thalassa Mahdia",
+   "logo": null,
+   "heroImg": "photo",
+   "heroV": 1795176850133,
+   "stars": 4,
+   "pill": ""
+  },
+  "sousse-aquapark": {
+   "nom": "Thalassa Sousse Aquapark",
+   "ville": "Sousse",
+   "email": "aquapark@thalassa-hotels.com",
+   "tel": "+216 73 275 355",
+   "facebook": "https://www.facebook.com/thalassa.sousse/?locale=fr_FR",
+   "instagram": "https://www.instagram.com/thalassahotels/",
+   "linkedin": "",
+   "lieu": "",
+   "court": "Aquapark Sousse",
+   "accroche": "Le parc aquatique de Sousse",
+   "description": "Un parc aquatique pour toute la famille.",
+   "chiffres": [
+    [
+     "12",
+     "toboggans"
+    ]
+   ],
+   "services": [],
+   "map": "Thalassa Sousse Aquapark",
+   "cats": [
+    {
+     "id": "eeb5775b67",
+     "label": "Vu",
+     "photos": [
+      {
+       "id": "811d93d7ae",
+       "mb": 0.1
+      },
+      {
+       "id": "c58127afc4",
+       "mb": 0.1
+      }
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "9b7830810e",
+     "title": "THALASSA_Sousse",
+     "ready": true,
+     "mb": 15.2
+    }
+   ],
+   "heroVid": null,
+   "heroImg": "photo",
+   "logo": null,
+   "heroV": 1795532948440,
+   "stars": 4,
+   "pill": ""
+  },
+  "aquasplash": {
+   "nom": "Aquasplash Thalassa Sousse",
+   "ville": "Sousse",
+   "email": "aquapark@thalassa-hotels.com",
+   "tel": "+216 73 275 355",
+   "facebook": "https://www.facebook.com/Aquasplash.thalassa.sousse/?locale=fr_FR",
+   "instagram": "https://www.instagram.com/thalassahotels/",
+   "linkedin": "",
+   "lieu": "",
+   "court": "Aquasplash",
+   "accroche": "Sensations et fous rires",
+   "description": "Un parc aquatique rempli de sensations fortes.",
+   "chiffres": [
+    [
+     "10",
+     "toboggans"
+    ]
+   ],
+   "services": [],
+   "map": "Aquasplash Thalassa Sousse",
+   "cats": [
+    {
+     "id": "d76cedef95",
+     "label": "Photos Aquasplash Thalassa Sousse",
+     "photos": [
+      {
+       "id": "551d5f099b",
+       "mb": 0.3
+      },
+      {
+       "id": "7834b4f01c",
+       "mb": 0.3
+      },
+      {
+       "id": "f4a9dc3057",
+       "mb": 0.3
+      },
+      {
+       "id": "260633b0e5",
+       "mb": 0.3
+      },
+      {
+       "id": "86974a65d3",
+       "mb": 0.3
+      },
+      {
+       "id": "254ab6918d",
+       "mb": 0.3
+      },
+      {
+       "id": "560cada027",
+       "mb": 0.3
+      },
+      {
+       "id": "0edbe34bbb",
+       "mb": 0.4
+      },
+      {
+       "id": "1cc609c455",
+       "mb": 0.4
+      },
+      {
+       "id": "1beeaa3e0d",
+       "mb": 0.4
+      },
+      {
+       "id": "638f70778f",
+       "mb": 0.3
+      },
+      {
+       "id": "5bf7c7baff",
+       "mb": 0.3
+      },
+      {
+       "id": "b1a3643497",
+       "mb": 0.4
+      },
+      {
+       "id": "ee336263e4",
+       "mb": 0.3
+      },
+      {
+       "id": "f468d1680f",
+       "mb": 0.3
+      },
+      {
+       "id": "d5c6903529",
+       "mb": 0.3
+      },
+      {
+       "id": "2fad41c7f0",
+       "mb": 0.1
+      },
+      {
+       "id": "7e32b99c0b",
+       "mb": 0.1
+      },
+      {
+       "id": "a88fa298ab",
+       "mb": 0.1
+      },
+      {
+       "id": "f7c86d82a9",
+       "mb": 0.1
+      },
+      {
+       "id": "2598a86f94",
+       "mb": 0.1
+      },
+      {
+       "id": "332140c61d",
+       "mb": 0.1
+      },
+      {
+       "id": "849aa8bb57",
+       "mb": 0.1
+      },
+      {
+       "id": "7bcbb38e57",
+       "mb": 0.1
+      },
+      {
+       "id": "2f9f5b2700",
+       "mb": 0.1
+      },
+      {
+       "id": "1d6df33590",
+       "mb": 0.1
+      },
+      {
+       "id": "15130f332d",
+       "mb": 0.1
+      },
+      {
+       "id": "1b014ce9c5",
+       "mb": 0.1
+      },
+      {
+       "id": "76974f6dd1",
+       "mb": 0.1
+      },
+      {
+       "id": "a265c69a90",
+       "mb": 0.1
+      },
+      {
+       "id": "25f31691a0",
+       "mb": 0.1
+      },
+      {
+       "id": "ce670add35",
+       "mb": 0.1
+      },
+      {
+       "id": "39ef2a59b9",
+       "mb": 0.1
+      },
+      {
+       "id": "8748911b7a",
+       "mb": 0.1
+      },
+      {
+       "id": "e3eac3a026",
+       "mb": 0.1
+      },
+      {
+       "id": "ae72428293",
+       "mb": 0.2
+      },
+      {
+       "id": "5035e53d91",
+       "mb": 0.1
+      }
+     ]
+    }
+   ],
+   "videos": [],
+   "heroVid": null,
+   "heroImg": "photo",
+   "logo": null,
+   "heroV": 1795692438168,
+   "stars": 4,
+   "pill": ""
+  }
+ },
+ "v": 2,
+ "order": [
+  "sousse",
+  "monastir",
+  "mahdia",
+  "sousse-aquapark",
+  "aquasplash"
+ ],
+ "home": {
+  "t": {
+   "fr": {
+    "eyebrow": "THALASSA HOTELS",
+    "title": "",
+    "subtitle": "Nos hôtels, séjours d’exception en Tunisie. Choisissez un lieu pour des vacances inoubliables.",
+    "cta": "Découvrir nos hôtels",
+    "welcome": "Bienvenue sur notre site de photos ! Nous vous invitons à les consulter et à les charger, elles sont libres de tout droit.",
+    "h_eyebrow": "NOS HÔTELS",
+    "h_title": "Découvrez nos établissements",
+    "h_sub": "Des hôtels d’exception au cœur des plus belles destinations tunisiennes.",
+    "brand_tag": "Le choix idéal pour vos vacances",
+    "brand_btn": "En savoir plus",
+    "b_title": "Pour les agences de voyage",
+    "b_text": "Photos, vidéos et logos libres de droits. Téléchargement direct, sans compte.",
+    "b_btn": "Accéder aux photos",
+    "f_addr": "Tunisie",
+    "f_follow": "Suivez-nous",
+    "f_copy": "© {year} Thalassa Hotels. ",
+    "f_l1": "Mentions légales",
+    "f_l2": "Politique de confidentialité",
+    "n_hotels": "Hôtels",
+    "n_ag": "Agences",
+    "n_contact": "+216 73 520 520"
+   },
+   "en": {
+    "eyebrow": "THALASSA HOTELS",
+    "title": "",
+    "subtitle": "Our hotels, exceptional stays in Tunisia. Choose a place for an unforgettable holiday.",
+    "cta": "Discover our hotels",
+    "welcome": "Welcome to our photo website! We invite you to browse and download the images, which are completely free of rights.",
+    "h_eyebrow": "OUR HOTELS",
+    "h_title": "Discover our properties",
+    "h_sub": "Exceptional hotels in the heart of Tunisia’s most beautiful destinations.",
+    "brand_tag": "The ideal choice for your holidays",
+    "brand_btn": "Learn more",
+    "b_title": "For travel agencies",
+    "b_text": "Royalty-free photos, videos and logos. Direct download, no account needed.",
+    "b_btn": "Browse the photos",
+    "f_addr": "Tunisia",
+    "f_follow": "Follow us",
+    "f_copy": "© {year} Thalassa Hotels. All rights reserved.",
+    "f_l1": "Legal notice",
+    "f_l2": "Privacy policy",
+    "n_hotels": "Hotels",
+    "n_ag": "Agencies",
+    "n_contact": "Contact"
+   },
+   "de": {
+    "eyebrow": "THALASSA HOTELS",
+    "title": "",
+    "subtitle": "Unsere Hotels, außergewöhnliche Aufenthalte in Tunesien. Wählen Sie einen Ort für unvergessliche Ferien.",
+    "cta": "Unsere Hotels entdecken",
+    "welcome": "Willkommen auf unserer Foto-Website! Wir laden Sie ein, die Bilder anzusehen und herunterzuladen – sie sind völlig rechtefrei.",
+    "h_eyebrow": "UNSERE HOTELS",
+    "h_title": "Entdecken Sie unsere Häuser",
+    "h_sub": "Außergewöhnliche Hotels an den schönsten Reisezielen Tunesiens.",
+    "brand_tag": "Die ideale Wahl für Ihren Urlaub",
+    "brand_btn": "Mehr erfahren",
+    "b_title": "Für Reisebüros",
+    "b_text": "Rechtefreie Fotos, Videos und Logos. Direkter Download, ohne Konto.",
+    "b_btn": "Zu den Fotos",
+    "f_addr": "Tunesien",
+    "f_follow": "Folgen Sie uns",
+    "f_copy": "© {year} Thalassa Hotels. Alle Rechte vorbehalten.",
+    "f_l1": "Impressum",
+    "f_l2": "Datenschutz",
+    "n_hotels": "Hotels",
+    "n_ag": "Reisebüros",
+    "n_contact": "Kontakt"
+   },
+   "ru": {
+    "eyebrow": "THALASSA HOTELS",
+    "title": "",
+    "subtitle": "Наши отели — исключительный отдых в Тунисе. Выберите место для незабываемого отпуска.",
+    "cta": "Узнать об отелях",
+    "welcome": "Добро пожаловать на наш фотосайт! Приглашаем вас просматривать и скачивать фотографии — они свободны от любых прав.",
+    "h_eyebrow": "НАШИ ОТЕЛИ",
+    "h_title": "Откройте для себя наши отели",
+    "h_sub": "Исключительные отели в самых красивых уголках Туниса.",
+    "brand_tag": "Идеальный выбор для вашего отпуска",
+    "brand_btn": "Подробнее",
+    "b_title": "Для туристических агентств",
+    "b_text": "Фото, видео и логотипы без ограничений по правам. Прямая загрузка, без регистрации.",
+    "b_btn": "К фотографиям",
+    "f_addr": "Тунис",
+    "f_follow": "Подписывайтесь",
+    "f_copy": "© {year} Thalassa Hotels. Все права защищены.",
+    "f_l1": "Правовая информация",
+    "f_l2": "Политика конфиденциальности",
+    "n_hotels": "Отели",
+    "n_ag": "Агентствам",
+    "n_contact": "Контакты"
+   }
+  },
+  "links": {
+   "cta": "#hotels",
+   "brand": "#agences",
+   "banner": "#hotels",
+   "l1": "",
+   "l2": ""
+  },
+  "social": {
+   "facebook": "",
+   "instagram": "https://www.instagram.com/thalassahotels/",
+   "youtube": "https://www.youtube.com/",
+   "linkedin": "https://www.linkedin.com/in/thalassa-hotels-978137450"
+  },
+  "hero": [],
+  "banner": null
+ },
+ "docs": [],
+ "accueil": {
+  "t": {
+   "fr": {
+    "nav_hotels": "Hôtels",
+    "nav_x1": "Expériences",
+    "nav_x2": "Actualités",
+    "nav_agences": "Agences",
+    "nav_contact": "Contact",
+    "hero_eyebrow": "THALASSA HOTELS",
+    "hero_title": "Monastir, Mahdia, Sousse.",
+    "hero_text": "Nos hôtels, séjours d'exception en Tunisie. Choisissez un lieu pour des vacances inoubliables.",
+    "hero_btn": "Découvrir nos hôtels",
+    "welcome": "Bienvenue sur notre site de photos ! Nous vous invitons à les consulter et à les charger, elles sont libres de tout droit.",
+    "sec_eyebrow": "NOS HÔTELS",
+    "sec_title": "Découvrez nos établissements",
+    "sec_text": "Des hôtels d'exception au cœur des plus belles destinations tunisiennes",
+    "brand_tag": "Le choix idéal pour vos vacances",
+    "brand_btn": "En savoir plus",
+    "ag_title": "Pour les agences de voyage",
+    "ag_text": "Photos, vidéos et logos libres de droits. Téléchargement direct, sans compte.",
+    "ag_mail": "Nous écrire",
+    "foot_place": "Tunisie",
+    "foot_follow": "Suivez-nous",
+    "foot_rights": "",
+    "foot_legal1": "Mentions légales",
+    "foot_legal2": "Politique de confidentialité"
+   },
+   "en": {
+    "nav_hotels": "Hotels",
+    "nav_x1": "Experiences",
+    "nav_x2": "News",
+    "nav_agences": "Agencies",
+    "nav_contact": "Contact",
+    "hero_eyebrow": "THALASSA HOTELS",
+    "hero_title": "Monastir, Mahdia, Sousse.",
+    "hero_text": "Our hotels, exceptional stays in Tunisia. Choose a destination for an unforgettable holiday.",
+    "hero_btn": "Discover our hotels",
+    "welcome": "Welcome to our photo site! You are invited to browse and download them, they are completely royalty-free.",
+    "sec_eyebrow": "OUR HOTELS",
+    "sec_title": "Discover our properties",
+    "sec_text": "Exceptional hotels in the heart of Tunisia's most beautiful destinations",
+    "brand_tag": "The ideal choice for your holidays",
+    "brand_btn": "Learn more",
+    "ag_title": "For travel agencies",
+    "ag_text": "Royalty-free photos, videos and logos. Direct download, no account needed.",
+    "ag_mail": "Write to us",
+    "foot_place": "Tunisia",
+    "foot_follow": "Follow us",
+    "foot_rights": "All rights reserved.",
+    "foot_legal1": "Legal notice",
+    "foot_legal2": "Privacy policy"
+   },
+   "de": {
+    "nav_hotels": "Hotels",
+    "nav_x1": "Erlebnisse",
+    "nav_x2": "Neuigkeiten",
+    "nav_agences": "Agenturen",
+    "nav_contact": "Kontakt",
+    "hero_eyebrow": "THALASSA HOTELS",
+    "hero_title": "Monastir, Mahdia, Sousse.",
+    "hero_text": "Unsere Hotels, außergewöhnliche Aufenthalte in Tunesien. Wählen Sie einen Ort für unvergessliche Ferien.",
+    "hero_btn": "Unsere Hotels entdecken",
+    "welcome": "Willkommen auf unserer Fotoseite! Sie können die Fotos ansehen und herunterladen, sie sind vollständig rechtefrei.",
+    "sec_eyebrow": "UNSERE HOTELS",
+    "sec_title": "Entdecken Sie unsere Häuser",
+    "sec_text": "Außergewöhnliche Hotels in den schönsten Reisezielen Tunesiens",
+    "brand_tag": "Die ideale Wahl für Ihren Urlaub",
+    "brand_btn": "Mehr erfahren",
+    "ag_title": "Für Reisebüros",
+    "ag_text": "Rechtefreie Fotos, Videos und Logos. Direkter Download, ohne Konto.",
+    "ag_mail": "Schreiben Sie uns",
+    "foot_place": "Tunesien",
+    "foot_follow": "Folgen Sie uns",
+    "foot_rights": "Alle Rechte vorbehalten.",
+    "foot_legal1": "Impressum",
+    "foot_legal2": "Datenschutz"
+   },
+   "ru": {
+    "nav_hotels": "Отели",
+    "nav_x1": "Впечатления",
+    "nav_x2": "Новости",
+    "nav_agences": "Агентствам",
+    "nav_contact": "Контакты",
+    "hero_eyebrow": "THALASSA HOTELS",
+    "hero_title": "Монастир, Махдия, Сусс.",
+    "hero_text": "Наши отели — незабываемый отдых в Тунисе. Выберите место для идеального отпуска.",
+    "hero_btn": "Открыть наши отели",
+    "welcome": "Добро пожаловать на наш фотосайт! Приглашаем вас просматривать и скачивать фотографии — они свободны от авторских прав.",
+    "sec_eyebrow": "НАШИ ОТЕЛИ",
+    "sec_title": "Откройте для себя наши отели",
+    "sec_text": "Выдающиеся отели в самых красивых уголках Туниса",
+    "brand_tag": "Идеальный выбор для вашего отпуска",
+    "brand_btn": "Подробнее",
+    "ag_title": "Для турагентств",
+    "ag_text": "Фото, видео и логотипы без ограничений по правам. Прямая загрузка без регистрации.",
+    "ag_mail": "Написать нам",
+    "foot_place": "Тунис",
+    "foot_follow": "Мы в соцсетях",
+    "foot_rights": "Все права защищены.",
+    "foot_legal1": "Правовая информация",
+    "foot_legal2": "Политика конфиденциальности"
+   }
+  },
+  "menu": [
+   {
+    "id": "hotels",
+    "url": "#hotels",
+    "show": true
+   },
+   {
+    "id": "x1",
+    "url": "",
+    "show": false
+   },
+   {
+    "id": "x2",
+    "url": "",
+    "show": false
+   },
+   {
+    "id": "agences",
+    "url": "#agences",
+    "show": true
+   },
+   {
+    "id": "contact",
+    "url": "#contact",
+    "show": true
+   }
+  ],
+  "links": {
+   "brand_url": "#logos-card",
+   "ag_url": "/zip/logos",
+   "fb": "",
+   "ig": "https://www.instagram.com/thalassahotels/",
+   "yt": "https://www.youtube.com/",
+   "li": "www.linkedin.com/in/thalassa-hotels-978137450",
+   "legal1": "",
+   "legal2": ""
+  },
+  "colors": {
+   "gold": "#c9a24d",
+   "navy": "#0b2a55"
+  },
+  "logo": null,
+  "slides": [],
+  "agBg": null,
+  "v": 1,
+  "logoWhite": true
+ }
+}

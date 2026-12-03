@@ -1,0 +1,9 @@
+﻿# Dépendances (réinstallées avec "npm install")
+node_modules/
+# DONNEES DU SITE: ne jamais envoyer sur GitHub (mot de passe admin, photos, vidéos)
+data/admin.json
+# Secrets et fichiers locaux
+.env
+*.log
+.DS_Store
+Thumbs.db

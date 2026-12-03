@@ -1,0 +1,161 @@
+{
+ "groupe": {
+  "nom": "Thalassa Hotels",
+  "email": "contact@thalassa-hotels.net",
+  "tel": "+216 00 000 000",
+  "whatsapp": "21600000000"
+ },
+ "logos": [
+  {
+   "id": "dd6521f4ef",
+   "ext": ".jpg",
+   "name": "Thalassa_Hotels.jpg"
+  }
+ ],
+ "hotels": {
+  "sousse": {
+   "nom": "Royal Elyssa Thalasso et Spa",
+   "ville": "Sousse",
+   "accroche": "Le spa face à la baie de Sousse",
+   "description": "Un hôtel balnéaire pensé pour le bien-être.",
+   "chiffres": [
+    [
+     "300",
+     "chambres"
+    ],
+    [
+     "4",
+     "restaurants"
+    ]
+   ],
+   "services": [
+    "Thalassothérapie et spa",
+    "All inclusive"
+   ],
+   "map": "Royal Elyssa Thalasso Spa Sousse",
+   "cats": [],
+   "videos": [],
+   "heroVid": null,
+   "heroImg": null,
+   "court": "Royal Elyssa"
+  },
+  "monastir": {
+   "nom": "Royal Thalassa Monastir",
+   "ville": "Monastir",
+   "accroche": "Les pieds dans l’eau, au calme",
+   "description": "Au bord d’une des plus belles plages de Monastir.",
+   "chiffres": [
+    [
+     "300",
+     "chambres"
+    ],
+    [
+     "3",
+     "restaurants"
+    ]
+   ],
+   "services": [
+    "All inclusive",
+    "Club enfants"
+   ],
+   "map": "Royal Thalassa Monastir",
+   "cats": [
+    {
+     "id": "676c06a767",
+     "label": "resturants",
+     "photos": [
+      {
+       "id": "b5f8fb6829",
+       "mb": 0.3
+      }
+     ]
+    }
+   ],
+   "videos": [],
+   "court": "Royal Thalassa"
+  },
+  "mahdia": {
+   "nom": "Thalassa Mahdia Aquapark",
+   "ville": "Mahdia",
+   "accroche": "L’aquapark qui fait le séjour",
+   "description": "Un hôtel pour les familles, construit autour de son parc aquatique.",
+   "chiffres": [
+    [
+     "300",
+     "chambres"
+    ],
+    [
+     "12",
+     "toboggans"
+    ]
+   ],
+   "services": [
+    "Aquapark inclus",
+    "All inclusive"
+   ],
+   "map": "Thalassa Mahdia Aquapark",
+   "cats": [],
+   "videos": [],
+   "court": "Thalassa Mahdia"
+  },
+  "sousse-aquapark": {
+   "nom": "Thalassa Sousse Aquapark",
+   "ville": "Sousse",
+   "court": "Aquapark Sousse",
+   "accroche": "Le parc aquatique de Sousse",
+   "description": "Un parc aquatique pour toute la famille.",
+   "chiffres": [
+    [
+     "12",
+     "toboggans"
+    ]
+   ],
+   "services": [
+    "Toboggans",
+    "Piscines"
+   ],
+   "map": "Thalassa Sousse Aquapark",
+   "cats": [],
+   "videos": [
+    {
+     "id": "9b7830810e",
+     "title": "THALASSA_Sousse",
+     "ready": true,
+     "mb": 15.2
+    }
+   ],
+   "heroVid": "9b7830810e",
+   "heroImg": "video:9b7830810e"
+  },
+  "aquasplash": {
+   "nom": "Aquasplash Thalassa Sousse",
+   "ville": "Sousse",
+   "court": "Aquasplash",
+   "accroche": "Sensations et fous rires",
+   "description": "Un parc aquatique rempli de sensations fortes.",
+   "chiffres": [
+    [
+     "10",
+     "toboggans"
+    ]
+   ],
+   "services": [
+    "Toboggans",
+    "Piscines"
+   ],
+   "map": "Aquasplash Thalassa Sousse",
+   "cats": [],
+   "videos": [],
+   "heroVid": null,
+   "heroImg": null
+  }
+ },
+ "v": 2,
+ "order": [
+  "sousse",
+  "monastir",
+  "mahdia",
+  "sousse-aquapark",
+  "aquasplash"
+ ]
+}

@@ -1,0 +1,71 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Administration — Thalassa</title>
+<style>
+:root{--ink:#161a1d;--mute:#6b7478;--line:#e6e9ea;--soft:#f3f5f5;--sea:#0e6a8a;--red:#b3261e}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,"Segoe UI",sans-serif;color:var(--ink);background:var(--soft)}
+header{background:#fff;border-bottom:1px solid var(--line);padding:14px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:5}
+header b{font-size:1.1rem;margin-right:8px}header nav{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+.tab,button,.btn{font:inherit;border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:6px;cursor:pointer;color:var(--ink);text-decoration:none;display:inline-block}
+.tab.add{border-style:dashed;font-weight:700}.tab[aria-pressed=true],.pri{background:var(--ink);color:#fff;border-color:var(--ink)}.pri:hover{background:var(--sea)}
+.dng{color:var(--red);border-color:#e8c4c1}main{max-width:1100px;margin:0 auto;padding:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px;margin-bottom:22px}h2{margin:0 0 14px;font-size:1.25rem}
+label{display:block;font-weight:600;margin:12px 0 4px;font-size:.92rem}input,textarea{font:inherit;width:100%;padding:9px 11px;border:1px solid #cfd5d7;border-radius:6px}
+textarea{min-height:90px}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}small{color:var(--mute)}
+.cat{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.bar input{flex:1;min-width:180px;font-weight:600}
+.ph{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}.ph div{position:relative;aspect-ratio:1;background:var(--soft);border-radius:6px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}.ph .x,.ph .c{position:absolute;bottom:4px;padding:3px 8px;font-size:.8rem;border-radius:4px}.ph .x{right:4px;background:#fff;color:var(--red)}.ph .c{left:4px;background:#fff}
+.vid{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.vid input{flex:1;min-width:200px}
+.up{position:relative;overflow:hidden}.up input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:6px;display:none;z-index:9}
+.login{max-width:380px;margin:12vh auto}@media(max-width:700px){.row{grid-template-columns:1fr}}
+</style></head><body><div id="app"></div><div id="toast"></div><script>
+const $=s=>document.querySelector(s),E=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let DB,TAB='sousse',busy=0,poll;
+function toast(t,ms=2600){const x=$('#toast');x.textContent=t;x.style.display='block';clearTimeout(x.t);if(ms)x.t=setTimeout(()=>x.style.display='none',ms)}
+async function api(m,u,b){const o={method:m,credentials:'same-origin'};if(b instanceof FormData)o.body=b;else if(b){o.headers={'Content-Type':'application/json'};o.body=JSON.stringify(b)}
+ const r=await fetch(u,o),j=await r.json().catch(()=>({}));if(r.status==401&&u!='/api/login'){boot();throw new Error('Connexion requise')}if(!r.ok)throw new Error(j.error||'Erreur');return j}
+async function run(f,ok){try{await f();if(ok)toast(ok)}catch(e){toast(e.message,5000)}}
+async function boot(){const me=await fetch('/api/me').then(r=>r.json());if(me.ok)return load();
+ $('#app').innerHTML=`<div class="card login"><h2>${me.setup?'Créer le mot de passe administrateur':'Administration'}</h2><label>Mot de passe${me.setup?' (8 caractères minimum)':''}</label><input id="pw" type="password" autofocus><label style="font-weight:400;display:flex;gap:8px;align-items:center"><input type="checkbox" id="sh" style="width:auto"> Afficher le mot de passe</label><p><button class="pri" id="go">${me.setup?'Créer et entrer':'Se connecter'}</button></p></div>`;
+ const go=()=>run(async()=>{await api('POST',me.setup?'/api/setup':'/api/login',{password:$('#pw').value});load()});$('#go').onclick=go;$('#sh').onchange=e=>{$('#pw').type=e.target.checked?'text':'password'};$('#pw').onkeydown=e=>{if(e.key=='Enter')go()}}
+async function load(){DB=await api('GET','/api/data');draw();clearInterval(poll);poll=setInterval(async()=>{const pend=Object.values(DB.hotels).some(h=>h.videos.some(v=>!v.ready&&!v.failed));if(!pend||busy)return;
+ const d=await api('GET','/api/data').catch(()=>0);if(!d)return;DB=d;if(!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||''))draw()},5000)}
+function draw(){const H=DB.hotels;if(!H[TAB]&&TAB!='g'&&TAB!='l')TAB=DB.order[0];$('#app').innerHTML=`<header><b>Administration</b><nav>${DB.order.map(k=>`<button class="tab" aria-pressed="${TAB==k}" data-t="${k}">${E(H[k].nom)}</button>`).join('')}<button class="tab" aria-pressed="${TAB=='l'}" data-t="l">Logos</button><button class="tab" aria-pressed="${TAB=='g'}" data-t="g">Général</button><button class="tab add" id="addh" title="Ajouter un hôtel ou une section">+ Ajouter</button></nav><a class="btn" href="/" target="_blank">Voir le site</a><button id="lo">Déconnexion</button></header><main>${TAB=='g'?gen():TAB=='l'?logos():hotel(TAB)}</main>`;
+ $('#addh').onclick=()=>{const n=prompt('Nom du nouvel hôtel ou de la nouvelle section');n&&run(async()=>{const r=await api('POST','/api/h',{nom:n});TAB=r.id;await load()},'Ajouté: il apparaît déjà sur le site')};
+ document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;draw()});$('#lo').onclick=()=>api('POST','/api/logout').then(boot);TAB=='g'?bindG():TAB=='l'?bindL():bindH(TAB)}
+const F=(id,l,v,t)=>`<label for="${id}">${l}</label>${t?`<textarea id="${id}">${E(v)}</textarea>`:`<input id="${id}" value="${E(v)}">`}`;
+function hotel(k){const h=DB.hotels[k];return `<div class="card"><h2>Textes de ${E(h.ville)}</h2><div class="row"><div>${F('nom','Nom complet',h.nom)}</div><div>${F('court','Nom court <small>(menu du site)</small>',h.court||h.nom)}</div></div>${F('ville','Ville',h.ville)}${F('accroche','Phrase d’accroche',h.accroche)}${F('desc','Description',h.description,1)}
+ <div class="row"><div>${F('chif','Chiffres clés <small>(une ligne: valeur | texte, ex: 300 | chambres)</small>',h.chiffres.map(c=>c[0]+' | '+c[1]).join('\n'),1)}</div><div>${F('serv','Services <small>(un par ligne)</small>',h.services.join('\n'),1)}</div></div>${F('map','Recherche Google Maps',h.map)}<p><button class="pri" id="sv">Enregistrer les textes</button></p></div>
+ <div class="card"><h2>Photos</h2><small>Aucune limite: envoyez autant de photos que vous voulez, et supprimez-les quand vous voulez. Les photos sont réduites automatiquement. Le bouton « Couverture » choisit l’image d’accueil de l’hôtel.</small>${h.cats.map(c=>`<div class="cat"><div class="bar"><input value="${E(c.label)}" data-cl="${c.id}"><span class="btn up">Ajouter des photos<input type="file" accept="image/*" multiple data-up="${c.id}"></span><button class="dng" data-dc="${c.id}">Supprimer la catégorie</button></div>
+ <div class="ph">${c.photos.map(p=>`<div><img loading="lazy" src="/media/${k}/photos/${c.id}/thumb/${p.id}.webp"><button class="c" data-cv="${c.id}|${p.id}">Couverture</button><button class="x" data-dp="${c.id}|${p.id}">Suppr.</button></div>`).join('')||'<small>Aucune photo.</small>'}</div></div>`).join('')}
+ <p><button id="nc">+ Nouvelle catégorie</button></p></div>
+ <div class="card"><h2>Vidéos</h2>${h.videos.map(v=>`<div class="vid"><input value="${E(v.title)}" data-vt="${v.id}">${v.ready?`<small>${v.mb} Mo</small><button data-vh="${v.id}">Utiliser en haut de page</button>`:v.failed?'<small style="color:var(--red)">Échec (ffmpeg ?)</small>':'<small>Compression en cours…</small>'}<button class="dng" data-dv="${v.id}">Supprimer</button></div>`).join('')}
+ ${h.heroVid?'<div class="bar"><small>Une vidéo d’accueil est affichée en haut de la page de l’hôtel.</small><button class="dng" id="rh">Retirer la vidéo d’accueil</button></div>':''}<div class="bar" style="margin-top:14px"><input id="vtitle" placeholder="Titre (si une seule vidéo)"><span class="btn pri up">Choisir et envoyer des vidéos<input type="file" accept="video/*,.vob" multiple id="vf"></span></div><small>La vidéo est compressée en 720p automatiquement (quelques minutes).</small></div>
+ <div class="card"><h2>Supprimer cet hôtel</h2><small>Supprime l’hôtel, ses photos et ses vidéos du site.</small><p><button class="dng" id="dh">Supprimer « ${E(h.nom)} »</button></p></div>`}
+function bindH(k){const q=s=>document.querySelectorAll(s),h=DB.hotels[k],P=`/api/h/${k}`;
+ $('#sv').onclick=()=>run(async()=>{await api('PUT',P,{nom:$('#nom').value,ville:$('#ville').value,accroche:$('#accroche').value,description:$('#desc').value,court:$('#court').value,map:$('#map').value,
+  chiffres:$('#chif').value.split('\n').map(l=>l.split('|').map(s=>s.trim())).filter(c=>c[0]),services:$('#serv').value.split('\n').map(s=>s.trim()).filter(Boolean)});await load()},'Enregistré');
+ $('#nc').onclick=()=>{const l=prompt('Nom de la catégorie');l&&run(async()=>{await api('POST',P+'/c',{label:l});await load()})};
+ q('[data-cl]').forEach(i=>i.onchange=()=>run(()=>api('PUT',`${P}/c/${i.dataset.cl}`,{label:i.value}),'Enregistré'));
+ q('[data-dc]').forEach(b=>b.onclick=()=>confirm('Supprimer cette catégorie et toutes ses photos ?')&&run(async()=>{await api('DELETE',`${P}/c/${b.dataset.dc}`);await load()}));
+ q('[data-up]').forEach(i=>i.onchange=async()=>{const L=[...i.files],cid=i.dataset.up;if(!L.length)return;busy=1;let n=0,err='';
+  try{for(let k=0;k<L.length;k+=15){const fd=new FormData();L.slice(k,k+15).forEach(f=>fd.append('files',f));toast('Envoi des photos… '+Math.min(k+15,L.length)+' / '+L.length,0);n+=(await api('POST',`${P}/c/${cid}/photos`,fd)).added}}catch(e){err=e.message}
+  busy=0;await load();toast(err?err:n+' photo(s) ajoutée(s)',err?6000:3000)});
+ q('[data-dp]').forEach(b=>b.onclick=()=>{const[c,p]=b.dataset.dp.split('|');confirm('Supprimer cette photo ?')&&run(async()=>{await api('DELETE',`${P}/c/${c}/photos/${p}`);await load()})});
+ q('[data-cv]').forEach(b=>b.onclick=()=>{const[c,p]=b.dataset.cv.split('|');run(()=>api('POST',`${P}/c/${c}/photos/${p}/cover`),'Photo de couverture mise à jour')});
+ q('[data-vt]').forEach(i=>i.onchange=()=>run(()=>api('PUT',`${P}/videos/${i.dataset.vt}`,{title:i.value}),'Enregistré'));
+ q('[data-vh]').forEach(b=>b.onclick=()=>{toast('Création de la vidéo d’accueil…',0);run(()=>api('POST',`${P}/videos/${b.dataset.vh}/hero`),'Vidéo d’accueil mise à jour')});
+ q('[data-dv]').forEach(b=>b.onclick=()=>confirm('Supprimer cette vidéo ?')&&run(async()=>{await api('DELETE',`${P}/videos/${b.dataset.dv}`);await load()}));
+ $('#dh').onclick=()=>confirm('Supprimer cet hôtel et tous ses médias ? Action définitive.')&&run(async()=>{await api('DELETE',P);TAB=DB.order[0];await load()},'Hôtel supprimé');
+ if($('#rh'))$('#rh').onclick=()=>run(async()=>{await api('DELETE',P+'/hero');await load()},'Vidéo d’accueil retirée');
+ $('#vf').onchange=async e=>{const L=[...e.target.files];if(!L.length)return;busy=1;let n=0,err='';
+  try{for(let k=0;k<L.length;k++){const fd=new FormData();if(L.length==1)fd.append('title',$('#vtitle').value);fd.append('file',L[k]);toast('Envoi de la vidéo '+(k+1)+' / '+L.length+'… ne fermez pas la page',0);await api('POST',P+'/videos',fd);n++}}catch(e){err=e.message}
+  busy=0;await load();toast(err?err:n+' vidéo(s) envoyée(s), compression en cours',err?6000:4000)}}
+function gen(){const g=DB.groupe;return `<div class="card"><h2>Informations générales</h2><div class="row"><div>${F('gn','Nom du groupe',g.nom)}${F('ge','Email',g.email)}</div><div>${F('gt','Téléphone',g.tel)}${F('gw','WhatsApp (chiffres seulement, avec indicatif)',g.whatsapp)}</div></div><p><button class="pri" id="sg">Enregistrer</button></p></div>
+ <div class="card"><h2>Mot de passe</h2>${F('np','Nouveau mot de passe (8 caractères minimum)','')}<p><button id="sp">Changer</button></p></div>`}
+function logos(){return `<div class="card"><h2>Logos</h2>${DB.logos.map(l=>`<div class="vid"><span style="flex:1">${E(l.name)}</span><button class="dng" data-dl="${l.id}">Supprimer</button></div>`).join('')||'<small>Aucun logo.</small>'}<p><span class="btn up">Ajouter des logos<input type="file" multiple id="lf"></span></p></div>`}
+function bindL(){$('#lf').onchange=e=>{const fd=new FormData();[...e.target.files].forEach(f=>fd.append('files',f));run(async()=>{await api('POST','/api/logos',fd);await load()},'Logos ajoutés')};
+ document.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>run(async()=>{await api('DELETE','/api/logos/'+b.dataset.dl);await load()}))}
+function bindG(){$('#np').type='password';const l=document.createElement('label');l.style.fontWeight='400';l.innerHTML='<input type="checkbox" style="width:auto"> Afficher';$('#np').after(l);l.firstChild.onchange=e=>{$('#np').type=e.target.checked?'text':'password'};$('#sg').onclick=()=>run(async()=>{await api('PUT','/api/groupe',{nom:$('#gn').value,email:$('#ge').value,tel:$('#gt').value,whatsapp:$('#gw').value});await load()},'Enregistré');
+ $('#sp').onclick=()=>run(()=>api('POST','/api/password',{password:$('#np').value}),'Mot de passe changé')}
+boot();
+</script></body></html>
